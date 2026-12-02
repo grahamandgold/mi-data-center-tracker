@@ -238,7 +238,6 @@
         <a href="stories.html" data-track="nav-stories" style="color:#4C5661;" style-hover="color:#14212E;">Stories</a>
         <a href="dashboard.html" data-track="nav-dashboard" style="color:#4C5661;" style-hover="color:#14212E;">Dashboard</a>
         <a href="learn.html" data-track="nav-learn" style="color:#4C5661;" style-hover="color:#14212E;">Learn</a>
-        <a href="your-voice-2026.html" data-track="nav-elections" style="color:#C4342C; font-weight:600;">Elections &rsquo;26</a>
         <a href="subscribe.html" data-track="nav-alerts" style="color:#FFFFFF; background:#1E6FC4; padding:9px 15px; letter-spacing:0.14em;" style-hover="background:#C4342C;">Get alerts</a>
       </div>
     </nav>
@@ -251,7 +250,6 @@
       <a href="dashboard.html" style="padding:15px 4px; border-bottom:1px solid var(--hair); font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink); display:flex; justify-content:space-between; align-items:center;">Dashboard <span style="color:var(--ink-faint);">&rarr;</span></a>
       <a href="learn.html" style="padding:15px 4px; border-bottom:1px solid var(--hair); font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink); display:flex; justify-content:space-between; align-items:center;">Learn <span style="color:var(--ink-faint);">&rarr;</span></a>
       <a href="faq.html" style="padding:15px 4px; border-bottom:1px solid var(--hair); font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink); display:flex; justify-content:space-between; align-items:center;">FAQ <span style="color:var(--ink-faint);">&rarr;</span></a>
-      <a href="your-voice-2026.html" style="padding:15px 4px; border-bottom:1px solid var(--hair); font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.1em; text-transform:uppercase; color:var(--alert); font-weight:600; display:flex; justify-content:space-between; align-items:center;">Elections &rsquo;26 <span>&rarr;</span></a>
       <a href="daily-briefing.html" style="margin:16px 0 4px; padding:15px; background:var(--accent); color:#FFFFFF; text-align:center; font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase;" style-hover="background:var(--alert);">Get the Daily Briefing &rarr;</a>
     </div>
 
@@ -266,15 +264,9 @@
       </div>
       <div style="flex:1; overflow:hidden; position:relative; display:flex; align-items:center;">
         <div style="display:flex; white-space:nowrap; animation:tickerScroll 52s linear infinite; font-family:'IBM Plex Mono',monospace; font-size:12px;">
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">7h</span><span style="color:var(--ink);">Girard Township locks in tight new rules for any data center</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">2h</span><span style="color:var(--ink);">Portage drafts rules to keep data centers out of neighborhoods</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">5h</span><span style="color:var(--ink);">Michigan town sues over nonstop data-center noise in federal court</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">6h</span><span style="color:var(--ink);">Eaton planners flag power and water risks from Amazon-linked site</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
-          <!-- duplicate for seamless loop -->
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">7h</span><span style="color:var(--ink);">Girard Township locks in tight new rules for any data center</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">2h</span><span style="color:var(--ink);">Portage drafts rules to keep data centers out of neighborhoods</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">5h</span><span style="color:var(--ink);">Michigan town sues over nonstop data-center noise in federal court</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
-          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">6h</span><span style="color:var(--ink);">Eaton planners flag power and water risks from Amazon-linked site</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
+          <sc-for list="{{ ticker }}" as="t" hint-placeholder-count="8">
+          <span style="display:inline-flex; align-items:center; padding:10px 24px; color:var(--ink-soft);"><span style="color:var(--alert); margin-right:10px;">{{ t.date }}</span><span style="color:var(--ink);">{{ t.title }}</span><span style="color:var(--hair); margin-left:24px;">/</span></span>
+          </sc-for>
         </div>
       </div>
     </div>
@@ -284,11 +276,11 @@
   <div style="max-width:1280px; margin:0 auto; padding:0 40px;">
     <div class="sop-strip" style="display:grid; grid-template-columns:repeat(4,1fr); border-bottom:1px solid var(--hair);">
       <div class="sop-cell" style="padding:18px 24px 18px 0; border-right:1px solid var(--hair);">
-        <div style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1;">20</div>
+        <div style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1;">{{ st.projects }}</div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-top:8px;">Tracked projects</div>
       </div>
       <div class="sop-cell" style="padding:18px 24px; border-right:1px solid var(--hair);">
-        <div style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1;">2.9<span style="font-family:'IBM Plex Mono',monospace; font-size:14px; color:var(--ink-faint); font-weight:500; margin-left:3px;">GW</span></div>
+        <div style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1;">{{ st.gw }}<span style="font-family:'IBM Plex Mono',monospace; font-size:14px; color:var(--ink-faint); font-weight:500; margin-left:3px;">GW</span></div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-top:8px;">Disclosed load</div>
       </div>
       <div class="sop-cell" style="padding:18px 24px; border-right:1px solid var(--hair);">
@@ -296,8 +288,8 @@
         <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-top:8px;">State summer peak</div>
       </div>
       <div class="sop-cell" style="padding:18px 0 18px 24px;">
-        <div style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1; color:var(--alert);">33</div>
-        <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-top:8px;">Local pauses &middot; 1.65&times; projects</div>
+        <div style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1; color:var(--alert);">{{ st.pauses }}</div>
+        <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-top:8px;">Local pauses &middot; {{ st.ratio }}&times; projects</div>
       </div>
     </div>
   </div>
@@ -316,54 +308,28 @@
       <!-- lead -->
       <article style="padding-bottom:24px; border-bottom:1px solid var(--hair); margin-bottom:22px;">
         <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px; font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.14em; text-transform:uppercase;">
-          <span style="color:#FFFFFF; background:var(--accent); padding:4px 9px;">West Michigan</span>
-          <span style="color:var(--ink-soft); border:1px solid var(--hair); padding:3px 8px;">Branch Co.</span>
-          <span style="color:var(--alert);">&bull; 7h ago</span>
+          <span style="color:#FFFFFF; background:var(--accent); padding:4px 9px;">{{ lead.region }}</span>
+          <span style="color:var(--ink-soft); border:1px solid var(--hair); padding:3px 8px;">{{ lead.place }}</span>
+          <span style="color:var(--alert);">&bull; {{ lead.date }}</span>
         </div>
-        <h3 style="font-size:39px; line-height:1.03; font-weight:800; letter-spacing:-0.02em; margin:0 0 14px;">Girard Township locks in tight new rules for any data center</h3>
-        <p style="font-size:16.5px; line-height:1.55; color:var(--ink-soft); margin:0 0 18px; max-width:56ch;">Branch County officials approved strict setbacks, noise limits, and height caps that make large projects far harder to build — giving residents near Coldwater clearer protection against sudden industrial development, while still allowing smaller facilities that meet the new standards.</p>
+        <h3 style="font-size:39px; line-height:1.03; font-weight:800; letter-spacing:-0.02em; margin:0 0 14px;">{{ lead.title }}</h3>
+        <p style="font-size:16.5px; line-height:1.55; color:var(--ink-soft); margin:0 0 18px; max-width:56ch;">{{ lead.dek }}</p>
         <div style="display:flex; align-items:center; justify-content:space-between;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--ink-faint);">Aggregated from <a href="#" style="color:var(--accent); text-decoration:underline; text-underline-offset:3px;">WTVB</a> &nearr;</span>
-          <a href="stories.html" style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink); border-bottom:2px solid var(--alert); padding-bottom:3px;">Read the story &rarr;</a>
+          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--ink-faint);">Aggregated from <a href="{{ lead.url }}" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline; text-underline-offset:3px;">{{ lead.source }}</a> &nearr;</span>
+          <a href="{{ lead.url }}" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink); border-bottom:2px solid var(--alert); padding-bottom:3px;">Read the story &rarr;</a>
         </div>
       </article>
 
       <!-- list -->
-      <a href="stories.html" style="display:block; padding:15px 0; border-bottom:1px solid var(--hair);" style-hover="background:var(--panel);">
+      <sc-for list="{{ wireList }}" as="w" hint-placeholder-count="5">
+      <a href="{{ w.url }}" target="_blank" rel="noopener" style="display:block; padding:15px 0; border-bottom:1px solid var(--hair);" style-hover="background:var(--panel);">
         <div style="display:flex; gap:16px; align-items:baseline;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--alert); flex:none; width:34px;">2h</span>
-          <div><div style="font-size:18px; line-height:1.2; font-weight:700; letter-spacing:-0.01em; color:var(--ink);">Portage drafts rules to keep data centers out of neighborhoods</div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.08em; color:var(--ink-faint); margin-top:8px; display:flex; gap:10px; align-items:center;"><span>Source: nwitimes.com &nearr;</span><span style="border:1px solid var(--hair); padding:2px 7px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent);">West Michigan &middot; Kalamazoo Co.</span></div></div>
+          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--alert); flex:none; width:44px;">{{ w.date }}</span>
+          <div><div style="font-size:18px; line-height:1.2; font-weight:700; letter-spacing:-0.01em; color:var(--ink);">{{ w.title }}</div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.08em; color:var(--ink-faint); margin-top:8px; display:flex; gap:10px; align-items:center;"><span>Source: {{ w.source }} &nearr;</span><span style="border:1px solid var(--hair); padding:2px 7px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent);">{{ w.tag }}</span></div></div>
         </div>
       </a>
-      <a href="stories.html" style="display:block; padding:15px 0; border-bottom:1px solid var(--hair);" style-hover="background:var(--panel);">
-        <div style="display:flex; gap:16px; align-items:baseline;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--alert); flex:none; width:34px;">5h</span>
-          <div><div style="font-size:18px; line-height:1.2; font-weight:700; letter-spacing:-0.01em; color:var(--ink);">Michigan town sues over nonstop data-center noise in federal court</div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.08em; color:var(--ink-faint); margin-top:8px; display:flex; gap:10px; align-items:center;"><span>Source: Yahoo News &nearr;</span><span style="border:1px solid var(--hair); padding:2px 7px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent);">Statewide</span></div></div>
-        </div>
-      </a>
-      <a href="stories.html" style="display:block; padding:15px 0; border-bottom:1px solid var(--hair);" style-hover="background:var(--panel);">
-        <div style="display:flex; gap:16px; align-items:baseline;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--alert); flex:none; width:34px;">6h</span>
-          <div><div style="font-size:18px; line-height:1.2; font-weight:700; letter-spacing:-0.01em; color:var(--ink);">Eaton planners flag power and water risks from Amazon-linked site</div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.08em; color:var(--ink-faint); margin-top:8px; display:flex; gap:10px; align-items:center;"><span>Source: Facebook &nearr;</span><span style="border:1px solid var(--hair); padding:2px 7px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent);">Mid-Michigan &middot; Eaton Co.</span></div></div>
-        </div>
-      </a>
-      <a href="stories.html" style="display:block; padding:15px 0; border-bottom:1px solid var(--hair);" style-hover="background:var(--panel);">
-        <div style="display:flex; gap:16px; align-items:baseline;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--alert); flex:none; width:34px;">6h</span>
-          <div><div style="font-size:18px; line-height:1.2; font-weight:700; letter-spacing:-0.01em; color:var(--ink);">Saline Township delays 12-year tax cut for Oracle data center</div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.08em; color:var(--ink-faint); margin-top:8px; display:flex; gap:10px; align-items:center;"><span>Source: The Sun Times News &nearr;</span><span style="border:1px solid var(--hair); padding:2px 7px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent);">SE Michigan &middot; Washtenaw Co.</span></div></div>
-        </div>
-      </a>
-      <a href="stories.html" style="display:block; padding:15px 0;" style-hover="background:var(--panel);">
-        <div style="display:flex; gap:16px; align-items:baseline;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--alert); flex:none; width:34px;">11h</span>
-          <div><div style="font-size:18px; line-height:1.2; font-weight:700; letter-spacing:-0.01em; color:var(--ink);">State officials may decide Mason-area data center instead of locals</div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.08em; color:var(--ink-faint); margin-top:8px; display:flex; gap:10px; align-items:center;"><span>Source: Lansing State Journal &nearr;</span><span style="border:1px solid var(--hair); padding:2px 7px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent);">Mid-Michigan &middot; Ingham Co.</span></div></div>
-        </div>
-      </a>
+      </sc-for>
     </div>
 
     <!-- COL 2 — LIVE MAP INSTRUMENT -->
@@ -378,10 +344,9 @@
       <div style="border:1px solid var(--hair); border-top:none; padding:16px 16px 18px;">
         <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:14px;">Projects by region</div>
         <div style="display:flex; flex-direction:column; gap:12px;">
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">SE Michigan</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">12</span></div><div style="height:6px; background:var(--panel-2);"><div style="height:100%; width:100%; background:var(--accent); transform-origin:left; animation:barGrow 1s cubic-bezier(.2,.8,.2,1) both;"></div></div></div>
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">West Michigan</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">4</span></div><div style="height:6px; background:var(--panel-2);"><div style="height:100%; width:33.3%; background:var(--accent); transform-origin:left; animation:barGrow 1s cubic-bezier(.2,.8,.2,1) 0.1s both;"></div></div></div>
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">Mid-Michigan</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">2</span></div><div style="height:6px; background:var(--panel-2);"><div style="height:100%; width:16.7%; background:var(--accent); transform-origin:left; animation:barGrow 1s cubic-bezier(.2,.8,.2,1) 0.2s both;"></div></div></div>
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">Northern Michigan</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">1</span></div><div style="height:6px; background:var(--panel-2);"><div style="height:100%; width:8.3%; background:var(--accent); transform-origin:left; animation:barGrow 1s cubic-bezier(.2,.8,.2,1) 0.3s both;"></div></div></div>
+          <sc-for list="{{ st.regions }}" as="r" hint-placeholder-count="4">
+          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">{{ r.label }}</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">{{ r.projects }}</span></div><div style="height:6px; background:var(--panel-2);"><div style="height:100%; {{ r.bar }} background:var(--accent); transform-origin:left; animation:barGrow 1s cubic-bezier(.2,.8,.2,1) both;"></div></div></div>
+          </sc-for>
         </div>
       </div>
     </div>
@@ -409,21 +374,13 @@
         <div style="font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--ink-faint); margin-top:10px; letter-spacing:0.05em;">Free &middot; delivered 7am ET &middot; unsubscribe anytime</div>
       </div>
 
-      <!-- YOUR VOICE 2026 -->
-      <div class="voice-feature" style="border:1px solid var(--alert); margin-top:16px;">
-        <div class="voice-feature-banner" style="background:#12233A; padding:18px; display:flex; align-items:center; gap:13px;">
-          <div style="flex:none; display:flex; align-items:center; justify-content:center; width:44px; height:44px;"><svg viewBox="0 0 1000 1015" aria-label="Michigan" preserveAspectRatio="xMidYMid meet" style="width:40px; height:auto; flex:none; display:block;"><path d="M880.5,983.6L872.1,994.3L874.0,1007.0L870.3,1008.4L701.3,1014.8L699.7,1003.6L449.0,1003.5L474.7,980.1L491.5,940.7L507.6,916.9L519.4,883.6L523.9,857.1L526.3,835.2L523.0,783.2L484.5,674.9L498.2,642.8L494.2,615.6L487.8,600.3L499.5,587.8L518.5,549.9L524.5,511.1L520.2,489.1L541.0,480.4L543.8,451.6L553.0,452.6L560.7,440.5L568.4,445.8L576.2,443.9L599.8,402.3L603.9,403.4L608.2,398.1L610.7,404.0L600.3,412.7L606.3,427.4L602.5,427.9L599.4,434.3L601.8,447.9L598.9,448.9L595.6,461.5L597.0,474.4L602.2,476.1L610.5,457.3L610.8,454.4L606.5,453.4L612.1,439.6L617.7,436.6L614.3,460.4L607.6,467.0L605.0,477.1L611.2,479.2L627.6,447.2L631.3,423.0L628.5,393.8L630.6,387.5L652.5,371.8L673.0,371.7L687.6,366.1L686.8,361.0L672.0,358.4L662.6,340.4L662.3,334.1L667.7,324.7L684.1,310.4L683.2,305.8L676.2,301.2L701.2,304.1L704.4,301.5L702.9,298.1L710.3,296.8L744.4,320.6L748.6,317.6L760.9,318.5L775.1,323.7L785.9,336.4L790.1,347.8L809.6,348.5L826.2,361.5L836.8,362.5L852.1,373.2L865.9,372.6L879.3,387.9L875.5,393.1L881.6,405.9L887.5,410.2L893.8,430.4L877.1,422.7L870.3,429.5L873.1,433.7L870.8,436.8L872.9,446.8L887.0,456.0L892.8,485.3L887.7,503.7L885.5,550.8L873.3,563.2L864.5,562.0L859.8,567.0L854.0,600.6L842.1,604.2L842.0,611.6L823.4,612.4L817.3,617.7L812.4,628.2L810.9,649.6L807.5,652.8L813.4,668.0L843.8,682.3L859.5,661.6L868.3,659.1L876.1,640.0L885.5,631.5L883.6,625.9L891.7,621.4L894.3,615.2L918.8,609.9L931.1,598.9L937.5,598.2L958.7,611.2L972.8,640.1L977.3,682.5L984.6,709.2L986.6,746.5L991.2,768.0L1000.0,785.0L993.3,805.8L988.3,849.6L979.0,864.3L973.9,863.7L966.2,870.5L969.0,865.6L962.9,856.6L966.6,854.5L965.8,851.4L973.1,848.8L973.1,843.3L964.4,840.5L950.3,849.0L954.2,862.4L947.7,861.8L942.7,869.6L940.3,893.1L936.5,899.7L917.0,907.3L911.0,919.6L910.3,946.0L903.4,949.8L903.6,960.1L893.3,972.2L887.5,972.7L884.3,982.5L880.5,983.6Z M185.6,246.7L161.6,234.2L37.2,200.5L26.7,175.5L2.2,164.1L0.0,160.3L11.3,153.0L48.7,141.3L78.4,116.0L125.3,111.5L148.7,99.4L161.1,85.4L180.6,83.8L191.1,66.5L218.2,45.7L230.5,41.0L249.9,19.0L279.5,3.8L311.0,0.1L332.6,3.3L337.7,6.9L338.1,13.7L307.6,16.2L309.3,25.2L294.7,32.2L281.8,46.2L273.6,49.2L273.2,58.5L267.0,59.9L265.0,66.8L258.5,70.7L255.5,82.0L246.7,89.0L241.7,113.7L244.4,121.5L247.4,121.5L255.2,109.2L284.2,90.0L278.8,98.3L280.3,100.9L292.0,98.1L314.6,100.0L334.5,107.8L336.3,114.4L342.1,111.8L352.8,122.2L354.3,131.4L364.3,146.0L370.7,153.3L379.2,155.5L377.9,166.0L383.3,171.7L411.2,172.9L426.1,166.1L431.6,169.0L433.8,176.8L445.9,183.4L456.1,175.5L464.9,182.6L466.7,172.2L463.5,164.2L467.4,161.1L473.7,165.9L471.3,174.4L476.0,173.1L478.9,178.3L493.5,162.8L508.4,158.2L531.9,142.1L539.6,144.7L567.4,138.4L613.4,141.0L645.0,127.4L682.8,124.2L673.6,137.2L673.9,163.7L670.1,167.2L673.9,174.8L684.9,173.7L698.4,181.7L723.2,174.5L733.1,186.2L743.1,183.4L749.5,171.7L769.0,172.7L773.8,165.9L785.9,166.6L788.1,171.1L783.8,186.2L788.5,217.3L783.4,220.3L774.6,218.9L770.6,228.7L774.4,231.0L779.9,227.3L786.4,228.0L790.1,233.7L798.7,236.5L793.1,243.4L814.5,259.8L818.5,260.5L821.4,255.1L827.8,260.3L831.4,256.4L825.1,240.6L830.6,243.6L847.7,241.4L854.4,243.9L860.4,257.6L867.9,262.3L862.4,273.0L856.8,274.9L844.8,269.2L830.9,271.5L816.9,265.2L799.9,266.8L788.2,263.3L760.8,267.3L755.0,271.5L741.6,261.7L735.5,265.0L734.0,255.6L725.9,255.0L720.0,250.4L715.5,254.9L716.4,264.3L709.7,269.1L714.4,285.4L708.7,288.4L698.2,282.0L675.3,257.7L635.1,243.3L614.6,242.6L590.0,266.6L575.8,263.1L565.5,265.3L561.8,268.7L562.9,273.7L543.1,265.7L526.1,266.1L517.4,269.8L511.6,276.1L508.2,295.0L500.1,295.8L491.4,304.1L487.8,303.1L485.0,310.8L479.5,310.1L478.7,318.1L473.6,319.4L475.0,328.6L466.2,323.8L462.4,316.2L468.9,311.8L473.3,297.8L479.2,298.5L482.5,293.3L486.1,284.7L484.5,278.9L479.2,277.4L471.4,288.7L458.4,282.8L454.4,284.1L455.5,292.7L447.3,308.3L434.1,313.0L431.6,317.0L428.6,292.8L423.2,288.2L420.0,292.5L419.7,310.7L402.5,323.4L386.2,360.4L352.1,409.3L353.4,418.3L344.7,416.2L334.5,400.3L346.2,375.5L345.0,370.4L340.4,366.6L333.2,373.3L320.9,375.3L316.2,372.8L328.1,347.3L328.2,326.8L324.2,319.3L329.6,315.7L326.3,310.8L303.3,295.5L290.4,297.2L285.2,291.3L292.9,281.4L280.2,269.3L270.9,266.1L265.2,268.1L255.1,261.4L241.0,261.1L235.7,255.9L218.9,261.7L217.3,257.2L200.3,255.7L185.6,246.7Z" fill="#FFFFFF"></path><circle cx="732.6" cy="832.9" r="30" fill="#CF102D"></circle><circle cx="732.6" cy="832.9" r="12" fill="#FFFFFF"></circle></svg></div>
-          <div style="line-height:1;">
-            <div style="font-size:22px; font-weight:900; letter-spacing:-0.01em; color:#FFFFFF; text-transform:uppercase;">Your Voice</div>
-            <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.36em; color:#C9781F; margin-top:6px;">2026</div>
-          </div>
-        </div>
-        <a class="voice-feature-copy" href="your-voice-2026.html" style="display:block; padding:16px 18px;" style-hover="background:var(--panel)">
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.16em; text-transform:uppercase; color:var(--alert); margin-bottom:9px;">2026 Elections &middot; On the trail</div>
-          <div style="font-size:16px; font-weight:700; line-height:1.3; color:var(--ink);">Track what your candidates are saying about data centers&hellip; or <em style="font-style:italic; color:var(--alert);">not saying!</em></div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink); border-bottom:2px solid var(--alert); padding-bottom:3px; display:inline-block; margin-top:14px;">See the candidate tracker &rarr;</div>
-        </a>
-      </div>
+      <!-- STATEHOUSE WATCH -->
+      <a href="stories.html" style="display:block; border:1px solid var(--alert); margin-top:16px; padding:18px;" style-hover="background:var(--panel)">
+        <div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.16em; text-transform:uppercase; color:var(--alert); margin-bottom:9px;">Statehouse watch &middot; January 2027</div>
+        <div style="font-size:16px; font-weight:700; line-height:1.3; color:var(--ink);">Governor-elect Benson has pledged a statewide pause on new data center construction until rules are in place.</div>
+        <p style="font-size:13px; line-height:1.5; color:var(--ink-soft); margin:10px 0 0;">Democrats take full control of Lansing in January. We&rsquo;ll track the bills as they move.</p>
+        <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink); border-bottom:2px solid var(--alert); padding-bottom:3px; display:inline-block; margin-top:14px;">Policy stories &rarr;</div>
+      </a>
 
       <!-- rail sponsor slot -->
       <div style="border:1px dashed var(--hair); margin-top:16px; padding:18px; text-align:center;">
@@ -477,14 +434,14 @@
       <div class="dashboard-diagram" style="background:var(--surface); padding:24px;">
         <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:18px;">Facilities by status</div>
         <div style="display:flex; align-items:center; gap:22px;">
-          <div style="position:relative; width:118px; height:118px; flex:none; border-radius:50%; background:conic-gradient(var(--accent) 0 20%, var(--gold) 20% 26.67%, var(--slate) 26.67% 90%, var(--gray) 90% 100%);">
-            <div style="position:absolute; inset:20px; background:var(--surface); border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center;"><span style="font-size:30px; font-weight:800; line-height:1;">20</span><span style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-top:2px;">Sites</span></div>
+          <div style="position:relative; width:118px; height:118px; flex:none; border-radius:50%; {{ st.donut }}">
+            <div style="position:absolute; inset:20px; background:var(--surface); border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center;"><span style="font-size:30px; font-weight:800; line-height:1;">{{ st.projects }}</span><span style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-top:2px;">Sites</span></div>
           </div>
           <div style="font-size:12px; display:flex; flex-direction:column; gap:9px;">
-            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--slate);"></span>Proposed / review <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">20</span></div>
-            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--gray);"></span>Withdrawn / rejected <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">3</span></div>
-            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--accent);"></span>Approved <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">6</span></div>
-            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--gold);"></span>Under construction <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">2</span></div>
+            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--slate);"></span>Proposed / review <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">{{ st.proposed }}</span></div>
+            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--gray);"></span>Withdrawn / rejected <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">{{ st.withdrawn }}</span></div>
+            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--accent);"></span>Approved <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">{{ st.approved }}</span></div>
+            <div style="display:flex; align-items:center; gap:8px;"><span style="width:9px; height:9px; background:var(--gold);"></span>Under construction <span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft); margin-left:auto;">{{ st.construction }}</span></div>
           </div>
         </div>
         <a class="dashboard-diagram-link" href="dashboard.html" data-track="dashboard-diagram-status" aria-label="Open the dashboard for facility status details"></a>
@@ -493,20 +450,20 @@
       <!-- buildout curve -->
       <div class="dashboard-diagram" style="background:var(--surface); padding:24px;">
         <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:14px;">The buildout curve &middot; disclosed MW</div>
-        <div style="display:flex; align-items:baseline; gap:12px; margin-bottom:10px;"><span style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1;">2.9<span style="font-size:15px; color:var(--ink-faint); font-family:'IBM Plex Mono',monospace; margin-left:3px;">GW</span></span><span style="font-size:11px; color:var(--ink-soft); line-height:1.3;">verified &middot; &asymp; 2 million homes' worth of power</span></div>
+        <div style="display:flex; align-items:baseline; gap:12px; margin-bottom:10px;"><span style="font-size:34px; font-weight:800; letter-spacing:-0.02em; line-height:1;">{{ st.gw }}<span style="font-size:15px; color:var(--ink-faint); font-family:'IBM Plex Mono',monospace; margin-left:3px;">GW</span></span><span style="font-size:11px; color:var(--ink-soft); line-height:1.3;">verified &middot; &asymp; {{ st.homes }} million homes' worth of power</span></div>
         <svg viewBox="0 0 300 96" style="width:100%; height:auto; display:block;">
           <polyline points="4,84 60,82 110,80 150,79 190,75 210,70 235,62 255,46 275,22 296,7" fill="none" stroke="var(--alert)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="650" stroke-dashoffset="650" style="animation:drawLine 2s ease-out 0.3s forwards;"></polyline>
         </svg>
-        <div style="display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-faint); margin-top:6px;"><span>Jan 24</span><span>Jun 26</span></div>
+        <div style="display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-faint); margin-top:6px;"><span>Jan 24</span><span>Now</span></div>
         <a class="dashboard-diagram-link" href="dashboard.html" data-track="dashboard-diagram-buildout" aria-label="Open the dashboard for the data-center buildout curve"></a>
       </div>
 
       <!-- legislative status -->
       <div style="background:var(--surface); padding:24px;">
         <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:14px;">Legislative status</div>
-        <div style="font-size:21px; font-weight:800; letter-spacing:-0.01em; margin-bottom:10px;">Senate SB 1046–1051</div>
-        <p style="font-size:13px; line-height:1.5; color:var(--ink-soft); margin:0 0 14px;">Eight-bill guardrail package — water caps, full-cost power, NDA ban, and community benefits. Priority item in the Senate Energy &amp; Environment Committee.</p>
-        <div style="border-top:1px solid var(--hair); padding-top:12px; font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.06em; color:var(--ink-soft);">Watch list — <span style="color:var(--alert);">5 pending decisions</span>, no confirmed date.</div>
+        <div style="font-size:21px; font-weight:800; letter-spacing:-0.01em; margin-bottom:10px;">New Legislature in January</div>
+        <p style="font-size:13px; line-height:1.5; color:var(--ink-soft); margin:0 0 14px;">Democrats take the House and keep the Senate and governor&rsquo;s office. Still pending as of our last check: the Senate guardrail package (SB 1046&ndash;1051: water caps, full-cost power, NDA ban, community benefits) and House Bills 6426&ndash;6427 (up-front disclosure, local protections).</p>
+        <div style="border-top:1px solid var(--hair); padding-top:12px; font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.06em; color:var(--ink-soft);">Watch list &mdash; <span style="color:var(--alert);">State Tax Commission</span> ruling on the Saline abatement; Benson&rsquo;s promised statewide pause.</div>
         <a href="stories.html" style="display:inline-block; margin-top:12px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; border-bottom:2px solid var(--alert); padding-bottom:3px; color:var(--ink);">Read the policy stories &rarr;</a>
       </div>
     </div>
@@ -516,11 +473,9 @@
       <div class="dashboard-diagram" style="background:var(--surface); padding:24px;">
         <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:16px;">Where the fight is &middot; by county</div>
         <div style="display:flex; flex-direction:column; gap:11px;">
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">Washtenaw</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">12</span></div><div style="height:7px; background:var(--panel-2); display:flex;"><div style="width:41.7%; background:var(--alert); transform-origin:left; animation:barGrow 1s ease .0s both;"></div><div style="width:58.3%; background:var(--accent); transform-origin:left; animation:barGrow 1s ease .05s both;"></div></div></div>
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">Oakland</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">7</span></div><div style="height:7px; background:var(--panel-2); display:flex;"><div style="width:25%; background:var(--alert); transform-origin:left; animation:barGrow 1s ease .1s both;"></div><div style="width:33.3%; background:var(--accent); transform-origin:left; animation:barGrow 1s ease .15s both;"></div></div></div>
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">Wayne</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">5</span></div><div style="height:7px; background:var(--panel-2); display:flex;"><div style="width:16.7%; background:var(--alert); transform-origin:left; animation:barGrow 1s ease .2s both;"></div><div style="width:25%; background:var(--accent); transform-origin:left; animation:barGrow 1s ease .25s both;"></div></div></div>
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">Ingham</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">4</span></div><div style="height:7px; background:var(--panel-2); display:flex;"><div style="width:16.7%; background:var(--alert); transform-origin:left; animation:barGrow 1s ease .3s both;"></div><div style="width:16.7%; background:var(--accent); transform-origin:left; animation:barGrow 1s ease .35s both;"></div></div></div>
-          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">Monroe</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">4</span></div><div style="height:7px; background:var(--panel-2); display:flex;"><div style="width:16.7%; background:var(--alert); transform-origin:left; animation:barGrow 1s ease .4s both;"></div><div style="width:16.7%; background:var(--accent); transform-origin:left; animation:barGrow 1s ease .45s both;"></div></div></div>
+          <sc-for list="{{ st.counties }}" as="c" hint-placeholder-count="5">
+          <div><div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:5px;"><span style="font-weight:600;">{{ c.name }}</span><span style="font-family:'IBM Plex Mono',monospace; color:var(--ink-soft);">{{ c.total }}</span></div><div style="height:7px; background:var(--panel-2); display:flex;"><div style="{{ c.pbar }} background:var(--alert); transform-origin:left; animation:barGrow 1s ease both;"></div><div style="{{ c.mbar }} background:var(--accent); transform-origin:left; animation:barGrow 1s ease .05s both;"></div></div></div>
+          </sc-for>
         </div>
         <div style="display:flex; gap:16px; margin-top:16px; font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint);"><span style="display:flex; align-items:center; gap:6px;"><span style="width:9px; height:9px; background:var(--alert);"></span>Projects</span><span style="display:flex; align-items:center; gap:6px;"><span style="width:9px; height:9px; background:var(--accent);"></span>Pauses</span></div>
         <a class="dashboard-diagram-link" href="dashboard.html" data-track="dashboard-diagram-county" aria-label="Open the dashboard for county activity details"></a>
@@ -560,7 +515,7 @@
             <button style="width:44px; height:44px; flex:none; border:none; border-radius:50%; background:var(--accent); color:#FFFFFF; font-size:15px; cursor:pointer; display:flex; align-items:center; justify-content:center;" style-hover="background:var(--alert);">&#9654;</button>
             <div style="flex:1; min-width:0;">
               <div style="font-size:14px; font-weight:800; letter-spacing:-0.01em; color:var(--ink);">Latest episode</div>
-              <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:var(--ink-faint); margin-top:3px;">Jul 9 &middot; 8 min &middot; new drop daily</div>
+              <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:var(--ink-faint); margin-top:3px;">Sep 8 &middot; show on hiatus</div>
             </div>
           </div>
           <div style="display:flex; align-items:flex-end; gap:2px; height:26px; margin-top:14px;">
@@ -578,7 +533,7 @@
     <!-- megawatt footnote -->
     <div class="megawatt-note" style="border:1px dashed var(--hair); padding:16px 20px; margin-top:24px; display:flex; gap:18px; align-items:baseline;">
       <span style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--alert); flex:none;">What's a megawatt?</span>
-      <span style="font-size:13.5px; line-height:1.55; color:var(--ink-soft);">One megawatt powers roughly <span style="color:var(--ink); font-weight:600;">800 homes</span>. Tracked projects have disclosed <span style="color:var(--ink); font-weight:600;">2.9 gigawatts</span> — about 2.3 million homes' worth — and most haven't filed their power needs yet. <a href="understanding-the-power.html" style="text-decoration:underline; text-underline-offset:3px;">Learn how the grid works &rarr;</a></span>
+      <span style="font-size:13.5px; line-height:1.55; color:var(--ink-soft);">One megawatt powers roughly <span style="color:var(--ink); font-weight:600;">800 homes</span>. Tracked projects have disclosed <span style="color:var(--ink); font-weight:600;">{{ st.gw }} gigawatts</span> — about {{ st.homes }} million homes' worth — and most haven't filed their power needs yet. <a href="understanding-the-power.html" style="text-decoration:underline; text-underline-offset:3px;">Learn how the grid works &rarr;</a></span>
     </div>
   </section>
 
@@ -710,14 +665,84 @@
   &quot;accent&quot;: { &quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#15487B&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#15487B&quot;, &quot;#2E6DA4&quot;, &quot;#1C5C8C&quot;], &quot;section&quot;: &quot;Theme&quot; },
   &quot;showAssistant&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Modules&quot; }
 }">
+
+const MO = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const RL = { se:'SE Michigan', metro:'SE Michigan', west:'West Michigan', mid:'Mid-Michigan', north:'Northern Michigan', statewide:'Statewide' };
+function fmtStory(s) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s.iso || '');
+  const date = m ? MO[+m[2] - 1] + ' ' + (+m[3]) : '';
+  const region = RL[s.region] || 'Statewide';
+  const place = s.county ? s.county + ' Co.' : 'Statewide';
+  return { title: s.title || '', dek: s.dek || '', url: s.url || s.source_url || 'stories.html', source: s.source || 'Source', date, region, place, tag: s.county ? region + ' · ' + place : region };
+}
+const COUNTY_REGION = (() => {
+  const R = {
+    se: 'Wayne,Oakland,Macomb,Washtenaw,Monroe,Livingston,St. Clair,St Clair,Lenawee',
+    west: 'Berrien,Cass,St. Joseph,St Joseph,Branch,Hillsdale,Van Buren,Kalamazoo,Calhoun,Allegan,Barry,Ottawa,Kent,Ionia,Muskegon,Montcalm,Newaygo,Oceana,Mecosta,Mason,Lake,Osceola',
+    mid: 'Ingham,Clinton,Eaton,Jackson,Shiawassee,Gratiot,Genesee,Saginaw,Midland,Bay,Isabella,Tuscola,Lapeer,Sanilac,Huron,Arenac,Gladwin,Clare',
+    north: 'Oscoda,Ogemaw,Iosco,Roscommon,Missaukee,Wexford,Manistee,Benzie,Grand Traverse,Leelanau,Kalkaska,Crawford,Antrim,Otsego,Montmorency,Alpena,Alcona,Charlevoix,Emmet,Cheboygan,Presque Isle,Mackinac,Luce,Chippewa,Schoolcraft,Delta,Alger,Marquette,Dickinson,Menominee,Iron,Baraga,Houghton,Keweenaw,Ontonagon,Gogebic'
+  };
+  const out = {};
+  Object.keys(R).forEach(k => R[k].split(',').forEach(c => { out[c.toLowerCase()] = k; }));
+  return out;
+})();
+function statusKey(s) {
+  s = String(s || '').toLowerCase();
+  if (s.includes('construction')) return 'construction';
+  if (/withdrawn|rejected|halted|dead/.test(s)) return 'withdrawn';
+  if (/operating|approved|conditionally/.test(s)) return 'approved';
+  return 'proposed';
+}
+function computeStats(pts) {
+  const proj = pts.filter(p => p.layer === 'projects');
+  const mor = pts.filter(p => p.layer === 'moratoria');
+  const mw = proj.reduce((t, p) => t + (parseFloat(String(p.power_mw || '').replace(/,/g, '')) || 0), 0);
+  const c = { proposed: 0, withdrawn: 0, approved: 0, construction: 0 };
+  proj.forEach(p => { c[statusKey(p.status)]++; });
+  const n = proj.length || 1;
+  const pct = k => (c[k] / n) * 100;
+  const a = pct('approved'), b = a + pct('construction'), d = b + pct('proposed');
+  const donut = 'background:conic-gradient(var(--accent) 0 ' + a.toFixed(2) + '%, var(--gold) ' + a.toFixed(2) + '% ' + b.toFixed(2) + '%, var(--slate) ' + b.toFixed(2) + '% ' + d.toFixed(2) + '%, var(--gray) ' + d.toFixed(2) + '% 100%);';
+  const reg = { se: 0, west: 0, mid: 0, north: 0 };
+  proj.forEach(p => { const r = COUNTY_REGION[String(p.county || '').toLowerCase()]; if (r) reg[r]++; });
+  const maxR = Math.max(1, ...Object.values(reg));
+  const regions = [['se','SE Michigan'],['west','West Michigan'],['mid','Mid-Michigan'],['north','Northern Michigan']].map(([k, label]) => ({ label, projects: reg[k], bar: 'width:' + (reg[k] / maxR * 100).toFixed(1) + '%;' }));
+  const cty = {};
+  proj.forEach(p => { if (p.county) { cty[p.county] = cty[p.county] || { p: 0, m: 0 }; cty[p.county].p++; } });
+  mor.forEach(p => { if (p.county) { cty[p.county] = cty[p.county] || { p: 0, m: 0 }; cty[p.county].m++; } });
+  const top = Object.keys(cty).map(k => ({ name: k, p: cty[k].p, m: cty[k].m, total: cty[k].p + cty[k].m })).sort((x, y) => y.total - x.total || x.name.localeCompare(y.name)).slice(0, 5);
+  const maxC = Math.max(1, ...top.map(t => t.total));
+  const counties = top.map(t => ({ name: t.name, total: t.total, pbar: 'width:' + (t.p / maxC * 100).toFixed(1) + '%;', mbar: 'width:' + (t.m / maxC * 100).toFixed(1) + '%;' }));
+  return {
+    projects: proj.length, pauses: mor.length, gw: (mw / 1000).toFixed(1), homes: (mw * 800 / 1e6).toFixed(1),
+    ratio: (mor.length / n).toFixed(2), proposed: c.proposed, withdrawn: c.withdrawn, approved: c.approved, construction: c.construction,
+    donut, regions, counties
+  };
+}
+// Fallback copy of live-data.json / map-data.json so the first paint is current even before fetch.
+const FALLBACK_STORIES = [{"title": "Wayne County briefly stops work on Google's Van Buren campus over a missing drain permit", "dek": "County inspectors cited work near county drains without a permit and missing silt controls at the 1 GW \"Project Cannoli\" site. Developer Panattoni says it is cooperating, and the county expects the pause to lift once a permit application is filed.", "url": "https://www.mlive.com/news/detroit/2026/11/construction-halted-on-large-google-data-center-in-michigan-over-permitting-issue.html", "source": "MLive", "region": "metro", "county": "Wayne", "iso": "2026-11-30T12:00:00Z"}, {"title": "U-M regents vote 7-1 to move ahead with the Los Alamos computing center in Ypsilanti Township", "dek": "The university calls it a research computing center, not a commercial data center. Township officials say they don't want its community benefits offer and will keep fighting the project.", "url": "https://planetdetroit.org/2026/11/um-regents-approve-los-alamos-computing-center/", "source": "Planet Detroit", "region": "metro", "county": "Washtenaw", "iso": "2026-11-19T22:00:00Z"}, {"title": "Lenox Township reschedules its 1,400-acre rezoning hearing for Dec. 4 after a lawsuit", "dek": "A local business won a temporary restraining order arguing the public notice was defective. The applicant's plan shows 10 buildings and more than 2 million square feet; earlier letters to the township described a data center campus.", "url": "https://www.macombdaily.com/2026/11/19/lenox-twp-data-center-public-hearing-rescheduled-for-december-4/", "source": "The Macomb Daily", "region": "metro", "county": "Macomb", "iso": "2026-11-19T15:00:00Z"}, {"title": "Related Digital, the Saline campus developer, proposes a data center in Windsor Township", "dek": "The developer plans a public open house on the Eaton County project, which is in early stages.", "url": "https://www.wilx.com/2026/11/16/data-center-proposed-eaton-countys-windsor-township/", "source": "WILX", "region": "mid", "county": "Eaton", "iso": "2026-11-16T16:00:00Z"}, {"title": "Oracle's co-CEO says the tech industry mishandled community engagement, pointing to Saline", "dek": "Speaking in Detroit, Mike Sicilia criticized the invite-only Saline Township groundbreaking and said Oracle is shifting to local hires and outreach as the $43 billion campus keeps rising.", "url": "https://www.crainsdetroit.com/technology/cdb-oracle-ceo-ai-fortune-mistakes-20261116/", "source": "Crain's Detroit Business", "region": "metro", "county": "Washtenaw", "iso": "2026-11-16T14:00:00Z"}, {"title": "Allen Park extends its data center moratorium another six months", "dek": "The unanimous vote stretches the pause the city first adopted June 9.", "url": "https://www.detroitnews.com/story/news/local/wayne-county/2026/11/12/allen-park-passes-data-center-moratorium-extension/92740664007/", "source": "The Detroit News", "region": "metro", "county": "Wayne", "iso": "2026-11-12T18:00:00Z"}];
+const FALLBACK_MEETINGS = [{"iso": "2026-12-04", "body": "Lenox Township", "topic": "Rescheduled public hearing on rezoning ~1,400 acres for a 2-million-sq-ft development described in developer letters as a data center campus", "region": "SE Michigan", "regionKey": "metro", "county": "Macomb", "time": "6:00 PM", "status": "Public hearing", "urgent": true, "link": "https://www.macombdaily.com/2026/11/19/lenox-twp-data-center-public-hearing-rescheduled-for-december-4/", "linkLabel": "Notice coverage", "stream": ""}];
+const FALLBACK_STATS = {"projects":25,"pauses":53,"gw":"3.0","homes":"2.4","ratio":"2.12","proposed":11,"withdrawn":8,"approved":3,"construction":3,"donut":"background:conic-gradient(var(--accent) 0 12.00%, var(--gold) 12.00% 24.00%, var(--slate) 24.00% 68.00%, var(--gray) 68.00% 100%);","regions":[{"label":"SE Michigan","projects":14,"bar":"width:100.0%;"},{"label":"West Michigan","projects":6,"bar":"width:42.9%;"},{"label":"Mid-Michigan","projects":4,"bar":"width:28.6%;"},{"label":"Northern Michigan","projects":1,"bar":"width:7.1%;"}],"counties":[{"name":"Washtenaw","total":14,"pbar":"width:28.6%;","mbar":"width:71.4%;"},{"name":"Wayne","total":9,"pbar":"width:21.4%;","mbar":"width:42.9%;"},{"name":"Oakland","total":8,"pbar":"width:21.4%;","mbar":"width:35.7%;"},{"name":"Ingham","total":7,"pbar":"width:21.4%;","mbar":"width:28.6%;"},{"name":"Macomb","total":7,"pbar":"width:7.1%;","mbar":"width:42.9%;"}]};
 class Component extends DCLogic {
-  state = { clock: '', refreshIn: '1:30', assembledPct: 74, region: 'All', navOpen: false, copied: null };
+  state = { clock: '', refreshIn: '1:30', assembledPct: 74, region: 'All', navOpen: false, copied: null, stories: FALLBACK_STORIES, meetings: FALLBACK_MEETINGS, stats: FALLBACK_STATS };
 
   componentDidMount() {
     this.applyTheme();
     this._start = Date.now();
     this.tick();
     this._iv = setInterval(() => this.tick(), 1000);
+    this.loadData();
+  }
+
+  async loadData() {
+    try {
+      const r = await fetch('live-data.json', { cache: 'no-store' });
+      if (r.ok) { const j = await r.json(); const s = (j.stories || []).slice().sort((a, b) => String(b.iso).localeCompare(String(a.iso))); this.setState({ stories: s.length ? s : this.state.stories, meetings: j.meetings || this.state.meetings }); }
+    } catch (e) {}
+    try {
+      const r = await fetch('map-data.json', { cache: 'no-store' });
+      if (r.ok) { const j = await r.json(); this.setState({ stats: computeStats(j.map_points || []) }); }
+    } catch (e) {}
   }
   componentDidUpdate() { this.applyTheme(); }
   componentWillUnmount() { if (this._iv) clearInterval(this._iv); }
@@ -757,17 +782,8 @@ class Component extends DCLogic {
   }
 
   renderVals() {
-    const M = [
-      { iso:'2026-07-10', time:'9:00 AM', kind:'State Hearing', org:'MI Public Service Commission', desc:'Open meeting \u2014 oversees large-load electric agreements', region:'Mid-Michigan', alert:false },
-      { iso:'2026-07-13', time:'7:00 PM', kind:'Moratorium Hearing', org:'Lansing City Council \u2014 Development & Planning', desc:'Public hearing: 182-day data center moratorium', region:'Mid-Michigan', alert:true },
-      { iso:'2026-07-14', time:'6:30 PM', kind:'Planning Comm.', org:'Meridian Township', desc:'Special-use standards for data centers', region:'Mid-Michigan', alert:false },
-      { iso:'2026-07-15', time:'7:00 PM', kind:'Moratorium Vote', org:'Forsyth Township', desc:'Vote: 12-month moratorium', region:'Northern Michigan', alert:true },
-      { iso:'2026-07-16', time:'7:00 PM', kind:'Board Meeting', org:'Waterford Township', desc:'Six-month pause on the agenda', region:'SE Michigan', alert:false },
-      { iso:'2026-07-18', time:'7:00 PM', kind:'Planning Comm.', org:'Gaines Township', desc:'Site-plan review \u2014 proposed campus', region:'West Michigan', alert:false },
-      { iso:'2026-07-20', time:'7:00 PM', kind:'Board Meeting', org:'Saline Township Board', desc:'Regular meeting \u2014 Stargate construction updates possible', region:'SE Michigan', alert:false },
-      { iso:'2026-07-21', time:'7:00 PM', kind:'Board Meeting', org:'Lenox Township Board', desc:'Regular meeting \u2014 data center zoning on the radar', region:'SE Michigan', alert:false }
-    ];
-    const today = new Date(2026, 6, 10); today.setHours(0,0,0,0);
+    const M = (this.state.meetings || []);
+    const today = new Date(); today.setHours(0,0,0,0);
     const fmtDate = (iso, time) => {
       const d = new Date(iso + 'T00:00:00');
       const days = Math.round((d - today) / 86400000);
@@ -779,19 +795,22 @@ class Component extends DCLogic {
       if (days < 7) return { rel: wdLong, sub: dm + ' \u00b7 ' + time };
       return { rel: dm, sub: wdShort + ' \u00b7 ' + time };
     };
+    const UP = M.filter(m => new Date(m.iso + 'T23:59:59') >= today).sort((a, b) => a.iso.localeCompare(b.iso)).map(m => ({ iso: m.iso, time: m.time || 'TBD', kind: m.status || m.kind || 'Meeting', org: m.body || m.org || '', desc: m.topic || m.desc || '', region: m.region || 'Statewide', alert: !!(m.urgent || m.alert) }));
     const regions = ['All','SE Michigan','Mid-Michigan','West Michigan','Northern Michigan'];
     const active = this.state.region;
     const chipBase = "font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.12em; text-transform:uppercase; padding:8px 13px; cursor:pointer; border:1px solid var(--hair);";
     const regionChips = regions.map(r => ({
       label: r,
-      count: r === 'All' ? M.length : M.filter(m => m.region === r).length,
+      count: r === 'All' ? UP.length : UP.filter(m => m.region === r).length,
       style: chipBase + (r === active ? 'background:var(--ink); color:var(--surface); border-color:var(--ink);' : 'background:var(--surface); color:var(--ink-soft);'),
       pick: () => this.setState({ region: r })
     }));
     const rowBase = 'display:grid; grid-template-columns:130px 160px 1fr 150px 120px; align-items:center; gap:20px; padding:16px 0; border-bottom:1px solid var(--hair);';
     const kickBase = "font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.12em; text-transform:uppercase; padding-left:14px;";
     const btnBase = "font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.12em; text-transform:uppercase; padding:8px 12px; text-align:center;";
-    const visibleMeetings = M.filter(m => active === 'All' || m.region === active).map(m => {
+    const VIS = UP.filter(m => active === 'All' || m.region === active);
+    const visibleMeetings = (VIS.length ? VIS : [{ empty: true }]).map(m => {
+      if (m.empty) return { rel: 'No dates', dateTime: 'Check back', kind: 'Calendar', org: 'No confirmed hearings on the calendar' + (active === 'All' ? '' : ' in ' + active), desc: 'New meetings are added as agendas are posted.', region: active === 'All' ? 'Statewide' : active, rowStyle: rowBase, datePad: '', relColor: 'color:var(--ink-faint);', kickerStyle: kickBase + 'color:var(--ink-soft); border-left:2px solid var(--hair);', btnStyle: btnBase + 'color:var(--ink); border:1px solid var(--trim);', btnLabel: 'All meetings \u2192' };
       const f = fmtDate(m.iso, m.time);
       return {
       rel: f.rel, dateTime: f.sub, kind:m.kind, org:m.org, desc:m.desc, region:m.region,
@@ -802,6 +821,8 @@ class Component extends DCLogic {
       btnStyle: btnBase + (m.alert ? 'color:var(--alert); border:1px solid var(--alert);' : 'color:var(--ink); border:1px solid var(--trim);'),
       btnLabel: m.alert ? 'Details \u2197' : 'Agenda \u2197'
     };});
+    const wireAll = (this.state.stories || []).map(fmtStory);
+    const wireTicker = wireAll.slice(0, 6);
     return {
       clock: this.state.clock,
       refreshIn: this.state.refreshIn,
@@ -815,7 +836,11 @@ class Component extends DCLogic {
       linkLabel: this.state.copied === 'link' ? 'Copied \u2713' : 'Copy link',
       embedLabel: this.state.copied === 'embed' ? 'Copied \u2713' : 'Copy embed code',
       regionChips,
-      visibleMeetings
+      visibleMeetings,
+      ticker: wireTicker.concat(wireTicker),
+      lead: wireAll[0] || {},
+      wireList: wireAll.slice(1, 6),
+      st: this.state.stats
     };
   }
 }

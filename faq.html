@@ -82,7 +82,7 @@
           <div style="font-size:16px; font-weight:800; text-transform:uppercase; letter-spacing:-0.01em;">Michigan Data Center Tracker</div>
           <div style="font-family:'IBM Plex Mono',monospace; font-size:8.5px; letter-spacing:0.24em; color:var(--faint); text-transform:uppercase; margin-top:4px;">Powered by Graham &amp; Gold</div>
         </div>
-      </a><nav class="site-nav" style="display:flex; align-items:center; flex-wrap:wrap; gap:12px 18px; font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase;"><a href="index.html" data-track="nav-home" style="color:#4C5661;" style-hover="color:#14212E;">Home</a><a href="live-map.html" data-track="nav-map" style="color:#4C5661;" style-hover="color:#14212E;">Live Map</a><a href="meetings.html" data-track="nav-meetings" style="color:#4C5661;" style-hover="color:#14212E;">Meetings</a><a href="data.html" data-track="nav-data" style="color:#4C5661;" style-hover="color:#14212E;">The Data</a><a href="stories.html" data-track="nav-stories" style="color:#4C5661;" style-hover="color:#14212E;">Stories</a><a href="dashboard.html" data-track="nav-dashboard" style="color:#4C5661;" style-hover="color:#14212E;">Dashboard</a><a href="learn.html" data-track="nav-learn" style="color:#14212E; font-weight:600; border-bottom:2px solid #C4342C; padding-bottom:4px;">Learn</a><a href="your-voice-2026.html" data-track="nav-elections" style="color:#C4342C; font-weight:600;" style-hover="color:#14212E;">Elections ’26</a><a href="subscribe.html" data-track="nav-alerts" style="color:#FFFFFF; background:#1E6FC4; padding:9px 15px; letter-spacing:0.14em;" style-hover="background:#C4342C;">Get alerts</a></nav>
+      </a><nav class="site-nav" style="display:flex; align-items:center; flex-wrap:wrap; gap:12px 18px; font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase;"><a href="index.html" data-track="nav-home" style="color:#4C5661;" style-hover="color:#14212E;">Home</a><a href="live-map.html" data-track="nav-map" style="color:#4C5661;" style-hover="color:#14212E;">Live Map</a><a href="meetings.html" data-track="nav-meetings" style="color:#4C5661;" style-hover="color:#14212E;">Meetings</a><a href="data.html" data-track="nav-data" style="color:#4C5661;" style-hover="color:#14212E;">The Data</a><a href="stories.html" data-track="nav-stories" style="color:#4C5661;" style-hover="color:#14212E;">Stories</a><a href="dashboard.html" data-track="nav-dashboard" style="color:#4C5661;" style-hover="color:#14212E;">Dashboard</a><a href="learn.html" data-track="nav-learn" style="color:#14212E; font-weight:600; border-bottom:2px solid #C4342C; padding-bottom:4px;">Learn</a><a href="subscribe.html" data-track="nav-alerts" style="color:#FFFFFF; background:#1E6FC4; padding:9px 15px; letter-spacing:0.14em;" style-hover="background:#C4342C;">Get alerts</a></nav>
     </div>
   </header>
 
@@ -107,7 +107,7 @@
           </div>
         </sc-for>
       </div>
-      <div style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#5F6875; margin-top:12px; line-height:1.6; letter-spacing:0.02em;">AS OF JULY 2026 &middot; Moratorium count via Michigan Public (Jun 29, 2026); project count via Michigan Public / Michigan Advance; statewide bills HB 5594&ndash;5596 &amp; SB 1018&ndash;1020. These figures move week to week &mdash; the running community list lives on the <a href="meetings.html">Meetings page</a>.</div>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#5F6875; margin-top:12px; line-height:1.6; letter-spacing:0.02em;">AS OF DECEMBER 2026 &middot; Project and pause counts from the tracker&rsquo;s sourced map; Michigan Public counted 52 local pauses by June 29, 2026. Statewide bills: HB 5594&ndash;5596, SB 1018&ndash;1020, SB 1046&ndash;1051. These figures move week to week &mdash; the running community list lives on the <a href="meetings.html">Meetings page</a>.</div>
     </section>
 
     <!-- TWO-SIDES SPLIT -->
@@ -177,7 +177,7 @@
     <section style="margin:20px 0;">
       <div style="background:#FFFFFF; border:1px solid rgba(12,30,51,0.13); border-left:4px solid #CF102D; padding:22px 26px;">
         <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#CF102D; margin-bottom:8px;">How we handle this</div>
-        <p style="font-size:14px; color:#4C5661; line-height:1.65; margin:0;">We aim to represent supporters and opponents fairly and to label who is making each claim. This page is <b style="color:#14212E;">general information, not legal or investment advice.</b> Rules, project status, and community counts are changing on a near-weekly basis in Michigan; figures here reflect the best public reporting as of July 2026, not an official registry. For the status of a specific project or ordinance, check with your local clerk or planning department. Spot an error or an imbalance? Tell us: <a href="#">tips@michigandatacentertracker.com</a>.</p>
+        <p style="font-size:14px; color:#4C5661; line-height:1.65; margin:0;">We aim to represent supporters and opponents fairly and to label who is making each claim. This page is <b style="color:#14212E;">general information, not legal or investment advice.</b> Rules, project status, and community counts are changing on a near-weekly basis in Michigan; figures here reflect the best public reporting as of December 2026, not an official registry. For the status of a specific project or ordinance, check with your local clerk or planning department. Spot an error or an imbalance? Tell us: <a href="#">tips@michigandatacentertracker.com</a>.</p>
       </div>
     </section>
 
@@ -221,10 +221,10 @@ class Component extends DCLogic {
   state = { open: 0 };
   renderVals() {
     const stats = [
-      { n: "~30", label: "AI data-center projects built or proposed statewide", color: "#0C1E33" },
-      { n: "52+", label: "Michigan communities that have paused approvals", color: "#CF102D" },
+      { n: "25", label: "data-center projects on the tracker’s map, built, proposed or withdrawn", color: "#0C1E33" },
+      { n: "53", label: "local pauses on the tracker’s map", color: "#CF102D" },
       { n: "6\u201312 mo", label: "typical length of a local pause, often extendable", color: "#0C1E33" },
-      { n: "Apr 2027", label: "end date in the stalled statewide-pause bills", color: "#EA5A1F" }
+      { n: "Jan 2027", label: "new governor and Legislature take office; Benson has pledged a statewide pause", color: "#EA5A1F" }
     ];
     const pros = [
       "Construction jobs and large up-front capital investment in the community.",
@@ -242,7 +242,7 @@ class Component extends DCLogic {
     ];
     const raw = [
       { q: "Why are so many data centers coming to Michigan now?",
-        a: "A 2025 state sales-and-use-tax exemption on data-center equipment made Michigan far more attractive to developers, and the state's cool climate, cheap land, and access to fresh water add to the appeal. Around 20 projects are now built or proposed \u2014 and the local response, both welcoming and resistant, followed that boom.",
+        a: "A 2025 state sales-and-use-tax exemption on data-center equipment made Michigan far more attractive to developers, and the state's cool climate, cheap land, and access to fresh water add to the appeal. About 25 projects are now tracked as built, proposed or recently withdrawn \u2014 and the local response, both welcoming and resistant, followed that boom.",
         src: "Michigan Advance & Michigan Public (Jun 2026); 2025 data-center tax legislation." },
       { q: "What do supporters and developers say the upside is?",
         a: "They point to construction jobs, hundreds of millions in private investment, a bigger local tax base, and grid improvements they help fund. State officials add that hosting this infrastructure keeps Michigan competitive for the broader tech and advanced-manufacturing economy. How many lasting local jobs each project creates is often debated.",
@@ -257,8 +257,8 @@ class Component extends DCLogic {
         a: "Yes \u2014 townships can adopt an interim (temporary) zoning ordinance under the Michigan Zoning Enabling Act. But Michigan law forbids using zoning to permanently exclude a lawful use where suitable land and a real need exist, so a pause has to be genuinely temporary and tied to studying and drafting rules.",
         src: "Michigan Zoning Enabling Act (MCL 125.3401 et seq.); land-use counsel cited in Michigan Public (Jun 2026)." },
       { q: "Is a statewide pause or statewide rules coming?",
-        a: "It's unsettled. Bipartisan bills (HB 5594\u20135596, SB 1018\u20131020) would halt approvals statewide until April 1, 2027, but they're stuck in committee. Gov. Gretchen Whitmer has said she won't sign a blanket moratorium, while supporting regulation of the industry \u2014 so the action, for now, remains local.",
-        src: "Planet Detroit (Mar & Jun 2026); Michigan Advance (Jun 2026)." },
+        a: "It may be. Gov.-elect Jocelyn Benson, who takes office in January 2027, has called for pausing new data center construction until the state sets rules on transparency, water, energy costs and tax breaks, and Democrats will control both chambers of the Legislature. Bipartisan moratorium bills (HB 5594\u20135596, SB 1018\u20131020) and the Senate's SB 1046\u20131051 guardrail package were still in committee as of our last check. Until something passes, the action remains local.",
+        src: "WDIV (Nov 10, 2026); Planet Detroit (Mar & Jun 2026); Michigan Advance (Jun & Nov 2026)." },
       { q: "What can I do \u2014 whether I support or oppose a project?",
         a: "Show up. These decisions are made in public: typically a planning-commission hearing followed by a township-board or city-council vote, with time for public comment. Watch your local agendas, speak during the comment period, and get your view on the record before the vote. Our Meetings page tracks the hearings for both sides.",
         src: "Michigan Open Meetings Act; township & city meeting procedures." }

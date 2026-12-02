@@ -244,20 +244,20 @@ window.MDCT_SOCIAL = {
 /* ---- By the Numbers (computed from map-data.json, updated 2026-06-29) ---- */
 /* Rebuild by hand or with: node scripts/compute-stats.mjs                    */
 window.MDCT_STATS = {
-  "projects": 20,
-  "activeProjects": 14,
+  "projects": 25,
+  "activeProjects": 17,
   "disclosedGW": "3.0",
-  "pauses": 42,
-  "communities": 82,
+  "pauses": 53,
+  "communities": 93,
   "statusBreakdown": [
     {
       "label": "Under construction",
-      "count": 1,
+      "count": 3,
       "color": "#dd8048"
     },
     {
       "label": "Approved",
-      "count": 2,
+      "count": 3,
       "color": "#E03131"
     },
     {
@@ -267,30 +267,30 @@ window.MDCT_STATS = {
     },
     {
       "label": "Withdrawn / rejected",
-      "count": 6,
+      "count": 8,
       "color": "#6f6a64"
     }
   ],
   "byRegion": [
     {
       "label": "SE Michigan",
-      "projects": 12,
-      "pauses": 25
+      "projects": 14,
+      "pauses": 33
     },
     {
       "label": "West Michigan",
-      "projects": 5,
+      "projects": 6,
       "pauses": 6
     },
     {
       "label": "Mid-Michigan",
-      "projects": 2,
-      "pauses": 5
+      "projects": 4,
+      "pauses": 7
     },
     {
       "label": "Northern Michigan",
       "projects": 1,
-      "pauses": 6
+      "pauses": 7
     }
   ]
 };

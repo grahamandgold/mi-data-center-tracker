@@ -97,7 +97,7 @@
           <div style="font-size:16px; font-weight:800; text-transform:uppercase; letter-spacing:-0.01em;">Michigan Data Center Tracker</div>
           <div style="font-family:'IBM Plex Mono',monospace; font-size:8.5px; letter-spacing:0.24em; color:var(--faint); text-transform:uppercase; margin-top:4px;">Powered by Graham &amp; Gold</div>
         </div>
-      </a><nav class="site-nav" style="display:flex; align-items:center; flex-wrap:wrap; gap:12px 18px; font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase;"><a href="index.html" data-track="nav-home" style="color:#4C5661;" style-hover="color:#14212E;">Home</a><a href="live-map.html" data-track="nav-map" style="color:#4C5661;" style-hover="color:#14212E;">Live Map</a><a href="meetings.html" data-track="nav-meetings" style="color:#14212E; font-weight:600; border-bottom:2px solid #C4342C; padding-bottom:4px;">Meetings</a><a href="data.html" data-track="nav-data" style="color:#4C5661;" style-hover="color:#14212E;">The Data</a><a href="stories.html" data-track="nav-stories" style="color:#4C5661;" style-hover="color:#14212E;">Stories</a><a href="dashboard.html" data-track="nav-dashboard" style="color:#4C5661;" style-hover="color:#14212E;">Dashboard</a><a href="learn.html" data-track="nav-learn" style="color:#4C5661;" style-hover="color:#14212E;">Learn</a><a href="your-voice-2026.html" data-track="nav-elections" style="color:#C4342C; font-weight:600;" style-hover="color:#14212E;">Elections ’26</a><a href="subscribe.html" data-track="nav-alerts" style="color:#FFFFFF; background:#1E6FC4; padding:9px 15px; letter-spacing:0.14em;" style-hover="background:#C4342C;">Get alerts</a></nav>
+      </a><nav class="site-nav" style="display:flex; align-items:center; flex-wrap:wrap; gap:12px 18px; font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase;"><a href="index.html" data-track="nav-home" style="color:#4C5661;" style-hover="color:#14212E;">Home</a><a href="live-map.html" data-track="nav-map" style="color:#4C5661;" style-hover="color:#14212E;">Live Map</a><a href="meetings.html" data-track="nav-meetings" style="color:#14212E; font-weight:600; border-bottom:2px solid #C4342C; padding-bottom:4px;">Meetings</a><a href="data.html" data-track="nav-data" style="color:#4C5661;" style-hover="color:#14212E;">The Data</a><a href="stories.html" data-track="nav-stories" style="color:#4C5661;" style-hover="color:#14212E;">Stories</a><a href="dashboard.html" data-track="nav-dashboard" style="color:#4C5661;" style-hover="color:#14212E;">Dashboard</a><a href="learn.html" data-track="nav-learn" style="color:#4C5661;" style-hover="color:#14212E;">Learn</a><a href="subscribe.html" data-track="nav-alerts" style="color:#FFFFFF; background:#1E6FC4; padding:9px 15px; letter-spacing:0.14em;" style-hover="background:#C4342C;">Get alerts</a></nav>
     </div>
   </header>
 
@@ -219,10 +219,12 @@ class Component extends DCLogic {
   }
 
   _monitors() {
-    return [
-      { body:"Lansing City Council — Dev. & Planning", region:"Mid-Michigan", when:"Sun Jul 13 · 7:00 PM", live:false, yt:"jfKfPfyJRdk" },
-      { body:"MI Public Service Commission", region:"Mid-Michigan", when:"Fri Jul 10 · 9:00 AM", live:false }
-    ];
+    const MO = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    const t = new Date(); const today = t.getFullYear() + "-" + String(t.getMonth()+1).padStart(2,"0") + "-" + String(t.getDate()).padStart(2,"0");
+    return (this.data || []).filter(m => m.iso >= today).sort((a, b) => a.iso.localeCompare(b.iso)).slice(0, 2).map(m => {
+      const d = new Date(m.iso + "T12:00:00");
+      return { body: m.body, region: m.region, when: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][d.getDay()] + " " + MO[d.getMonth()] + " " + d.getDate() + " \u00b7 " + (m.time || "TBD"), live: false };
+    });
   }
 
   _renderMonitors() {
@@ -254,18 +256,7 @@ class Component extends DCLogic {
 
   _data() {
     return [
-      {iso:"2026-07-08", day:8, time:"7:00 PM", type:"Board meeting", body:"Saline Township Board", region:"SE Michigan", county:"Washtenaw", topic:"Stargate construction updates possible", stream:true, urgent:false, link:"Agenda"},
-      {iso:"2026-07-09", day:9, time:"7:00 PM", type:"Board meeting", body:"Lenox Township Board", region:"SE Michigan", county:"Macomb", topic:"Data-center zoning on the radar", stream:true, urgent:false, link:"Agenda"},
-      {iso:"2026-07-10", day:10, time:"9:00 AM", type:"State hearing", body:"MI Public Service Commission", region:"Mid-Michigan", county:"Ingham", topic:"Oversees large-load electric agreements", stream:true, urgent:false, link:"Agenda"},
-      {iso:"2026-07-13", day:13, time:"7:00 PM", type:"Public hearing", body:"Lansing City Council — Development & Planning", region:"Mid-Michigan", county:"Ingham", topic:"182-day data center moratorium vote", stream:true, urgent:true, link:"Details"},
-      {iso:"2026-07-14", day:14, time:"6:30 PM", type:"Board meeting", body:"Portage City Council", region:"West Michigan", county:"Kalamazoo", topic:"Neighborhood setback rules draft", stream:false, urgent:false, link:"Agenda"},
-      {iso:"2026-07-15", day:15, time:"7:00 PM", type:"Planning commission", body:"Eaton Township Planning Commission", region:"Mid-Michigan", county:"Eaton", topic:"Amazon-linked site plan review", stream:true, urgent:false, link:"Agenda"},
-      {iso:"2026-07-16", day:16, time:"5:00 PM", type:"State hearing", body:"House Energy Committee", region:"Mid-Michigan", county:"Ingham", topic:"HB 6135–6142 testimony", stream:true, urgent:true, link:"Details"},
-      {iso:"2026-07-17", day:17, time:"7:00 PM", type:"Board meeting", body:"Girard Township Board", region:"West Michigan", county:"Branch", topic:"New ordinance follow-up", stream:false, urgent:false, link:"Agenda"},
-      {iso:"2026-07-21", day:21, time:"6:00 PM", type:"Board meeting", body:"Gaines Township Board", region:"West Michigan", county:"Kent", topic:"Proposal introduction", stream:false, urgent:false, link:"Agenda"},
-      {iso:"2026-07-22", day:22, time:"7:00 PM", type:"Public hearing", body:"Van Buren Township", region:"SE Michigan", county:"Wayne", topic:"Moratorium extension hearing", stream:true, urgent:false, link:"Details"},
-      {iso:"2026-07-24", day:24, time:"9:00 AM", type:"State hearing", body:"MPSC — Large-load docket", region:"Mid-Michigan", county:"Ingham", topic:"Large-load tariff public comment", stream:true, urgent:false, link:"Agenda"},
-      {iso:"2026-07-28", day:28, time:"7:00 PM", type:"Board meeting", body:"Genoa Township Board", region:"SE Michigan", county:"Livingston", topic:"New pause vote", stream:false, urgent:false, link:"Agenda"}
+      {iso:"2026-12-04", day:4, time:"6:00 PM", type:"Public hearing", body:"Lenox Township", region:"SE Michigan", county:"Macomb", topic:"Rescheduled public hearing on rezoning ~1,400 acres for a 2-million-sq-ft development described in developer letters as a data center campus", stream:false, urgent:true, link:"Notice coverage", url:"https://www.macombdaily.com/2026/11/19/lenox-twp-data-center-public-hearing-rescheduled-for-december-4/"}
     ];
   }
 
@@ -313,7 +304,7 @@ class Component extends DCLogic {
     const ad = document.getElementById("active-day");
     if (this.state.day) {
       ad.style.display = "flex";
-      ad.innerHTML = `<span style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--soft);">Filtered to ${this._wk(this.state.day)} Jul ${(+this.state.day.slice(-2))}</span><span id="clear-day" style="cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:var(--cherry); border:1px solid var(--cherry); padding:4px 9px;">Clear &times;</span>`;
+      ad.innerHTML = `<span style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--soft);">Filtered to ${this._wk(this.state.day)} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+this.state.day.slice(5,7)-1]} ${(+this.state.day.slice(-2))}</span><span id="clear-day" style="cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:var(--cherry); border:1px solid var(--cherry); padding:4px 9px;">Clear &times;</span>`;
       ad.querySelector("#clear-day").addEventListener("click", () => { this.state.day = null; this._render(); });
     } else { ad.style.display = "none"; }
 
@@ -350,7 +341,7 @@ class Component extends DCLogic {
           </div>
           <div style="display:flex; gap:8px; align-items:center; flex:none;">
             ${m.stream ? `<button class="watch-btn" data-i="${i}" style="border:1px solid var(--navy); background:var(--paper); color:var(--ink); font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; padding:9px 13px; cursor:pointer; display:flex; align-items:center; gap:7px;"><span style="color:var(--cherry);">&#9654;</span> Watch</button>` : `<span style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.08em; text-transform:uppercase; color:var(--faint);">Agenda only</span>`}
-            <a href="#" style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:#fff; background:var(--lake); padding:9px 13px;">${m.link} &nearr;</a>
+            <a href="${m.url || '#'}" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:#fff; background:var(--lake); padding:9px 13px;">${m.link} &nearr;</a>
           </div>
         </div>
         <div class="watch-panel" data-panel="${i}" style="display:none; padding:0 8px 22px;">
@@ -379,10 +370,14 @@ class Component extends DCLogic {
   }
 
   _renderCal(el) {
+    const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    const now = new Date();
+    const Y = now.getFullYear(), Mo = now.getMonth();
+    const ym = Y + "-" + String(Mo + 1).padStart(2, "0");
     const days = {};
-    this.data.forEach(m => { (days[m.day] = days[m.day] || []).push(m); });
-    const first = new Date(Date.UTC(2026, 6, 1)).getUTCDay();
-    const total = 31;
+    this.data.forEach(m => { if ((m.iso || "").slice(0, 7) === ym) { const dd = +m.iso.slice(8, 10); (days[dd] = days[dd] || []).push(m); } });
+    const first = new Date(Date.UTC(Y, Mo, 1)).getUTCDay();
+    const total = new Date(Date.UTC(Y, Mo + 1, 0)).getUTCDate();
     const heads = ["Su","Mo","Tu","We","Th","Fr","Sa"];
     let cells = "";
     heads.forEach(h => { cells += `<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.12em; text-transform:uppercase; color:var(--faint); padding:8px; text-align:center;">${h}</div>`; });
@@ -391,13 +386,13 @@ class Component extends DCLogic {
       const ms = days[d] || [];
       const has = ms.length ? "1" : "0";
       const dots = ms.slice(0,3).map(m => `<span style="width:8px; height:8px; border-radius:50%; background:${this._typeColor(m.type)};"></span>`).join("");
-      cells += `<div class="cal-day" data-has="${has}" data-iso="2026-07-${String(d).padStart(2,"0")}" style="background:var(--paper); min-height:96px; padding:8px 9px; position:relative;">
+      cells += `<div class="cal-day" data-has="${has}" data-iso="${ym}-${String(d).padStart(2,"0")}" style="background:var(--paper); min-height:96px; padding:8px 9px; position:relative;">
         <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:${ms.length ? "var(--ink)" : "var(--faint)"}; font-weight:${ms.length ? "700" : "400"};">${d}</div>
         ${ms.length ? `<div style="display:flex; gap:4px; margin-top:8px;">${dots}</div><div style="font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--soft); margin-top:8px; line-height:1.3;">${ms[0].body.split("—")[0].slice(0,22)}${ms.length>1?" +"+(ms.length-1):""}</div>` : ""}
       </div>`;
     }
     el.innerHTML = `<div style="display:grid; grid-template-columns:repeat(7,1fr); gap:1px; background:var(--hair); border:1px solid var(--hair);">${cells}</div>
-      <div style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.08em; color:var(--faint); margin-top:14px;">July 2026 &middot; click any highlighted day to see its meetings</div>`;
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.08em; color:var(--faint); margin-top:14px;">${MONTHS[Mo]} ${Y} &middot; click any highlighted day to see its meetings</div>`;
     el.querySelectorAll('.cal-day[data-has="1"]').forEach(c => c.addEventListener("click", () => {
       this.state.day = c.getAttribute("data-iso");
       this.state.view = "list";

@@ -110,7 +110,6 @@
 <tr><td><strong>Interconnection queue</strong></td><td>New / revised load requests that disclose megawatts &rarr; fills the <code>power_mw</code> blanks (14/19 undisclosed today).</td><td>MISO generator/load interconnection queue.</td><td><code>power_mw</code> on projects</td></tr>
 <tr><td><strong>Water-use permits</strong></td><td>Large-quantity withdrawal registrations near a tracked site &mdash; the #1 reader concern, largely untracked today.</td><td>EGLE water withdrawal / permits.</td><td>project <code>note</code> / new <code>water_use</code> field</td></tr>
 <tr><td><strong>Legislation</strong></td><td>Bills on data centers, tax abatement, or local-control preemption moving in Lansing.</td><td>Michigan Legislature bill tracker.</td><td>policy / context</td></tr>
-<tr><td><strong>Elections 2026</strong></td><td>Candidate statements on record, new filings, campaign-finance disclosures by race/region.</td><td>MI Bureau of Elections; FEC; candidate sites.</td><td>Your Voice 2026 dataset</td></tr>
 </tbody>
 </table>
 
@@ -144,7 +143,6 @@
 <tr><td><strong>A4 &middot; Grid &amp; Policy</strong></td><td>generation, transmission, policy</td><td>MPSC e-docket, MISO queue/MTEP, EIA, Legislature.</td><td>Daily (weekly for plants)</td></tr>
 <tr><td><strong>A5 &middot; Water</strong></td><td><code>water-live.json</code>, water fields</td><td>NOAA/GLERL gauges, EGLE withdrawals.</td><td>Hourly (levels) + daily (permits)</td></tr>
 <tr><td><strong>A6 &middot; Wire</strong></td><td>stories + ticker</td><td>Outlet feeds, keyword/municipality news queries.</td><td>Hourly</td></tr>
-<tr><td><strong>A7 &middot; Elections</strong></td><td>Your Voice 2026</td><td>Bureau of Elections, FEC, candidate statements.</td><td>Daily</td></tr>
 <tr><td><strong>Orchestrator</strong></td><td>merge, validate, stats, deploy</td><td>Runs agents on schedule; schema-validates; dedupes; recomputes stats; bumps <code>updated_at</code>; opens one PR per sweep.</td><td>On every run</td></tr>
 <tr><td><strong>Human Editor</strong></td><td>the publish gate</td><td>Reviews the PR diff + source links; sets Confirmed/Reported; approves &amp; merges.</td><td>2&times;/day</td></tr>
 </tbody>
