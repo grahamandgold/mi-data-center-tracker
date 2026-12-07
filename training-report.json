@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T23:14:50+00:00",
+ "generated_at": "2026-12-07T23:42:31+00:00",
  "totals": {
-  "published": 12,
+  "published": 20,
   "killed_by_andy": 0,
   "killed_by_judge": 200,
   "sent_back": 11,
@@ -10,7 +10,7 @@
  },
  "by_week": {
   "2026-W28": {
-   "published": 1,
+   "published": 0,
    "killed_human": 0,
    "killed_judge": 0,
    "sent_back": 11,
@@ -31,16 +31,72 @@
    "corrections": 0
   },
   "2026-W36": {
-   "published": 8,
+   "published": 0,
    "killed_human": 0,
    "killed_judge": 51,
    "sent_back": 0,
    "corrections": 0
   },
   "2026-W37": {
-   "published": 3,
+   "published": 0,
    "killed_human": 0,
    "killed_judge": 5,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W40": {
+   "published": 2,
+   "killed_human": 0,
+   "killed_judge": 0,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W42": {
+   "published": 1,
+   "killed_human": 0,
+   "killed_judge": 0,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W43": {
+   "published": 1,
+   "killed_human": 0,
+   "killed_judge": 0,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W44": {
+   "published": 2,
+   "killed_human": 0,
+   "killed_judge": 0,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W45": {
+   "published": 1,
+   "killed_human": 0,
+   "killed_judge": 0,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W46": {
+   "published": 7,
+   "killed_human": 0,
+   "killed_judge": 0,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W47": {
+   "published": 5,
+   "killed_human": 0,
+   "killed_judge": 0,
+   "sent_back": 0,
+   "corrections": 0
+  },
+  "2026-W49": {
+   "published": 1,
+   "killed_human": 0,
+   "killed_judge": 0,
    "sent_back": 0,
    "corrections": 0
   }
